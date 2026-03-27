@@ -1,0 +1,123 @@
+\documentclass{my_thesis}
+\usepackage{listings}
+\usepackage{xcolor}
+\title{Your title}
+\author{name \\ place}
+\date{July 13rd, 2025}
+
+\begin{document}
+
+% --------- 封面页 ---------
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+    
+    {\Huge\bfseries Your Title\par}
+    \vspace{1cm}
+    
+    {\Large A Research on Something Important\par}
+    \vfill
+
+    {\large
+        Author: Haward\\[0.5cm]
+        School: SYSU\\[0.5cm]
+        Date: July 13rd, 2025
+    }
+
+    \vspace*{2cm}
+\end{titlepage}
+
+
+\maketitle
+
+\begin{abstract}
+This is a demo for thesis in English
+\end{abstract}
+
+\newpage
+%----------------------------------------------------------------------------------------
+%	ARTICLE CONTENTS
+%----------------------------------------------------------------------------------------
+\section{Introduction}
+
+\section{Figures}
+
+% \begin{center}
+%     \includegraphics[width=0.8\linewidth]{fig1.jpg}    
+% \end{center}
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\linewidth]{fig1.jpg}
+    \caption{The caption of image1}
+    \label{fig:example} % 可选，用于引用
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\linewidth]{fig1.jpg}
+    \caption{The caption of image2}
+    \label{fig:example} % 可选，用于引用
+\end{figure}
+
+\newpage
+
+\section{Table}
+
+\begin{table}[htbp]
+    \caption{Scores}
+    \centering
+    \begin{tabular}{ccc}
+        \toprule
+        Course & Score & Level \\
+        \midrule
+        Math & 100 & A \\
+        Chinese & 99 & B \\
+        Physics & 60 & D \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:scores} % 可选，用于引用
+\end{table}
+
+
+\begin{table}[htbp]
+    \caption{Scores}
+    \centering
+    \begin{tabular}{ccc}
+        \toprule
+        Course & Score & Level \\
+        \midrule
+        Math & 50 & C \\
+        Chinese & 99 & D \\
+        Physics & 60 & E \\
+        \bottomrule
+    \end{tabular}
+    
+\end{table}
+
+\section{Math formula}
+$$ x+y=1 $$
+
+\section{Code}
+\lstset{
+    columns=fixed,
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    frame=none,
+    backgroundcolor=\color[RGB]{245,245,244},
+    keywordstyle=\color[RGB]{40,40,255},
+    numberstyle=\footnotesize\color{darkgray},
+    commentstyle=\it\color[RGB]{0,0,96},
+    stringstyle=\rmfamily\slshape\color[RGB]{128,0,0},
+    showstringspaces=false,
+    language=C++,
+}
+\begin{lstlisting}
+    #include<iostream>
+    using namespace std;
+
+    int main(){
+        cout<<"Hello world!"<<endl;
+    }
+\end{lstlisting}
+
+\end{document}
